@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-      - run: unzip PS5Translator.zip
+      - run: unzip "PS5Translator (2).zip"
       - run: gradle assembleDebug
         working-directory: PS5Translator
       - uses: actions/upload-artifact@v4
